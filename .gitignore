@@ -1,0 +1,14 @@
+node_modules
+.next
+.env
+.env.local
+next-env.d.ts
+*.tsbuildinfo
+
+# 이미지: 카드 사진(tarot-card/, public/cards/)은 올리지 않는다. README 캡처만 올린다.
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+!docs/images/*.png
